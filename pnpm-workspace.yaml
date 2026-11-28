@@ -9,6 +9,8 @@ minimumReleaseAgeExclude:
   - "@cloudhal/*"
 
 
-# The version the monorepo builds and tests sites with (its lockfile); newer releases need a newer wrangler.
+# The versions the monorepo builds and tests sites with (its lockfile): newer vite-plugin releases
+# need a newer wrangler, and one Vite means Astro and the Cloudflare plugin run the same Vite.
 overrides:
-  "@cloudflare/vite-plugin": 1.67.0
+  "@cloudflare/vite-plugin": 1.70.2
+  vite: 8.3.8
