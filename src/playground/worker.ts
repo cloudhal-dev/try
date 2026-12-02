@@ -5,8 +5,11 @@
  * Static files are served without SPA fallback (`not_found_handling: "none"` in wrangler.jsonc):
  * the session's blob store reads demo media from them and must see a real 404 for anything else.
  * Studio's client routes get its `index.html` here instead.
+ *
+ * No `@cloudhal/cloudflare/workerd-prelude` here: it works around an esbuild ordering bug, and
+ * this entry is bundled by Astro's Vite build. Under Astro 7.4.13 its top-level `await import()`
+ * even deadlocks the Worker at startup (cloudhal-dev/cloudhal#392).
  */
-import "@cloudhal/cloudflare/workerd-prelude";
 import { handle } from "@astrojs/cloudflare/handler";
 import { serveMedia, withRequestStore } from "@cloudhal/astro-renderer/runtime";
 import { createPlaygroundWorker, type PlaygroundEnv } from "@cloudhal/cloudflare/playground";
