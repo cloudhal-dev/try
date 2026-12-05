@@ -22,11 +22,11 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "14.4.9",
-    "@cloudhal/astro-renderer": "0.12.0",
-    "@cloudhal/cli": "0.12.0",
-    "@cloudhal/cloudflare": "0.12.0",
-    "@cloudhal/core-contracts": "0.12.0",
-    "@cloudhal/core-ts": "0.12.0",
+    "@cloudhal/astro-renderer": "0.13.0",
+    "@cloudhal/cli": "0.13.0",
+    "@cloudhal/cloudflare": "0.13.0",
+    "@cloudhal/core-contracts": "0.13.0",
+    "@cloudhal/core-ts": "0.13.0",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.4.13",
     "tailwindcss": "4.3.5"
@@ -35,6 +35,6 @@
     "@biomejs/biome": "2.5.15",
     "@cloudflare/workers-types": "5.20261007.1",
     "typescript": "7.0.2",
-    "wrangler": "4.169.0"
+    "wrangler": "4.170.0"
   }
 }
