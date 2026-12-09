@@ -13,4 +13,4 @@ minimumReleaseAgeExclude:
 # need a newer wrangler, and one Vite means Astro and the Cloudflare plugin run the same Vite.
 overrides:
   "@cloudflare/vite-plugin": 1.70.2
-  vite: 8.3.8
+  vite: 8.4.1
