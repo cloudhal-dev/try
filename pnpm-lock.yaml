@@ -174,20 +174,20 @@ importers:
         specifier: 14.4.11
         version: 14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1)
       '@cloudhal/astro-renderer':
-        specifier: 0.17.0
-        version: 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+        specifier: 0.18.0
+        version: 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       '@cloudhal/cli':
-        specifier: 0.17.0
-        version: 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(hono@4.13.23)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)
+        specifier: 0.18.0
+        version: 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(hono@4.13.23)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)
       '@cloudhal/cloudflare':
-        specifier: 0.17.0
-        version: 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)
+        specifier: 0.18.0
+        version: 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)
       '@cloudhal/core-contracts':
-        specifier: 0.17.0
-        version: 0.17.0
+        specifier: 0.18.0
+        version: 0.18.0
       '@cloudhal/core-ts':
-        specifier: 0.17.0
-        version: 0.17.0(better-sqlite3@13.2.0)
+        specifier: 0.18.0
+        version: 0.18.0(better-sqlite3@13.2.0)
       '@tailwindcss/vite':
         specifier: 4.3.5
         version: 4.3.5(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -668,12 +668,12 @@ packages:
       vitest:
         optional: true
 
-  '@cloudhal/agent-runtime@0.17.0':
-    resolution: {integrity: sha512-0SD/hYlwQST/Ag32pHGi+Lm9BA/bd/2G7/v8T8Amoi6pBpDc3u2jWfWWJG9tYEkH15mDS3YPWOG+hhtvDIeRTA==}
+  '@cloudhal/agent-runtime@0.18.0':
+    resolution: {integrity: sha512-syMveAVnCnzKzA569ulH/szTP9le5BTyAFBA3CLycs/Plinw95x/SI32AiKQK5D9d0WHCV9R2PkhV4wy1QtT+g==}
     engines: {node: '>=24'}
 
-  '@cloudhal/analytics@0.17.0':
-    resolution: {integrity: sha512-HK9fKrcg/yvKFcruTbX9sXL27LEXZkkP23wkXEH7odf1jEHdaVG+mHZhR7nwMiUtYxyeO43xOnDvT26juNSriA==}
+  '@cloudhal/analytics@0.18.0':
+    resolution: {integrity: sha512-65LqOUXzuXYtCWJMABDGT8eJD8ZLuc3REh2M9IS86tZIM91kI8xv0rvzlhiJOtNt81CvM6xTyvzT2gRGHAyroA==}
     engines: {node: '>=24'}
     peerDependencies:
       vitest: '>=3.0.0'
@@ -681,8 +681,8 @@ packages:
       vitest:
         optional: true
 
-  '@cloudhal/api@0.17.0':
-    resolution: {integrity: sha512-4gKWFi4MqYpa+4XOGqda7SWOUcENoXvCDJJNQIyPKBF/qBykQrxmLgdVCb3gLDym3n95/Sex3k4wcHkSn03oRQ==}
+  '@cloudhal/api@0.18.0':
+    resolution: {integrity: sha512-FmimyVFZhe+h+vfo0skWMVE5z8Q79JSX0nivJHTMCpFR/rvoOGGrcmEfmYJoIDgRFxD7rqqYLDsXxTojvrOV6g==}
     engines: {node: '>=24'}
     peerDependencies:
       '@hono/node-server': ^2.0.0
@@ -693,8 +693,8 @@ packages:
       better-sqlite3:
         optional: true
 
-  '@cloudhal/astro-renderer@0.17.0':
-    resolution: {integrity: sha512-lzuT2prXXJXqN8/GBXjwScyy4ot2XbWnMzvz9I6ifdDlcOdnyBblx1OC9rsOWW6X0GjVBSVMifj+ssO2XsKWRQ==}
+  '@cloudhal/astro-renderer@0.18.0':
+    resolution: {integrity: sha512-kutg+5fV+uhrsaKpWnEr2vYIlWc/OMGMMmOgmy9ENb9lKjJbvep6jdGfLHQgFkYwOyBbHVF0lfUeM9IvqCu5yQ==}
     engines: {node: '>=24'}
     peerDependencies:
       '@astrojs/cloudflare': ^14.3.0
@@ -703,19 +703,19 @@ packages:
       '@astrojs/cloudflare':
         optional: true
 
-  '@cloudhal/cli@0.17.0':
-    resolution: {integrity: sha512-FvcBs7MNxMubd/NoFE/uH28WOZQCVdoQ+RJ/M+RKcNgVqeMhuG4H91Z+6CeIUHd6Wuo7YxQPPsX5M80/TKRvzw==}
+  '@cloudhal/cli@0.18.0':
+    resolution: {integrity: sha512-wYlfQP655JB3omXOmTTZfk3jF0zXfeMk7dOUhY3rOROO2XyaHR8iCNNQqX6CRLXoNKmnKfDR1CYowpdNb/qLRQ==}
     engines: {node: '>=24'}
     hasBin: true
     peerDependencies:
       astro: ^7.4.0
 
-  '@cloudhal/cloudflare@0.17.0':
-    resolution: {integrity: sha512-kOkCDVr/+jGpXQX3ULXK+1rGPJ+yWAdzj24LelsW+xKpyEXFty1VQ/ySD+JPatuHWjN5/uLrbf6LA0SgBwHSYA==}
+  '@cloudhal/cloudflare@0.18.0':
+    resolution: {integrity: sha512-4vkj3TxH7iXAFOKuUNn+Qx7lO+9hHojJ5fCPMgbrIP5Qp/tFLZtw4X32222gSSQHW+AUBcvSQ+6GoyI38uZg1A==}
     engines: {node: '>=24'}
 
-  '@cloudhal/comments@0.17.0':
-    resolution: {integrity: sha512-3IbQzAfTiOphTxKoxpjIh7vzApN6zpcm4TjmjRlnJuK872ybXoR2wbg4A+05St/F91Ef06TDtjX12P0Io86R1w==}
+  '@cloudhal/comments@0.18.0':
+    resolution: {integrity: sha512-M/L7gJjS70Zqjveb5KGzoTL3OYMxG+7rTFYN7D2KT1B5PdGYuAjB02kCNXWOX3BJTIR7j2aiGmiy+CYEkFHm6w==}
     engines: {node: '>=24'}
     peerDependencies:
       vitest: '>=3.0.0'
@@ -723,12 +723,12 @@ packages:
       vitest:
         optional: true
 
-  '@cloudhal/core-contracts@0.17.0':
-    resolution: {integrity: sha512-H/t+6Z9G/1DcNa15fGbWmVRghjMXu1wJOcf1/7z9L6rKa4ih5s4S0ACNYpDO7cfIH421Dz1Z28GUblIbnhtL+g==}
+  '@cloudhal/core-contracts@0.18.0':
+    resolution: {integrity: sha512-5gwjnbL8R+oZs9zxbcwaGnxy8SP/90+GWdib6j8uUJNoEoWEpbDoqEW+z+PyEw8J2CqNpqrDwj7QhYmaI13wNg==}
     engines: {node: '>=24'}
 
-  '@cloudhal/core-ts@0.17.0':
-    resolution: {integrity: sha512-yqdVgYq0c32xYDin+XDqhFFgwhEDcEouqubGQXF1mdA3OaK7XqylAc0g6qqlt2bJ69592jCMULO1d+f5h5XHLA==}
+  '@cloudhal/core-ts@0.18.0':
+    resolution: {integrity: sha512-aXxw+cQ7iP/kK1LSeS+pzRTv+UpCk3lirrrQWPcrjlKaPhWKOy/V5src9/JVhTRTi/oVjlDNaJsG1w+hKnpVDg==}
     engines: {node: '>=24'}
     peerDependencies:
       better-sqlite3: ^13.0.0
@@ -736,8 +736,8 @@ packages:
       better-sqlite3:
         optional: true
 
-  '@cloudhal/forms@0.17.0':
-    resolution: {integrity: sha512-ZwzMtEkrR+DwRYlK9fmqTizwofdZr4rvg1ek1HB4Nl6gmeumkPATdWachRQeiwVqdRiSjGYSvjHPEYA8omohfA==}
+  '@cloudhal/forms@0.18.0':
+    resolution: {integrity: sha512-0zenBDRqX6+QvCB7BmQKztnmnUtLI0o2d2z/pLCMJmw/27rDaWyuhK6LWVNSfqn+oiIEKesHp94U73a3QTBX3w==}
     engines: {node: '>=24'}
     peerDependencies:
       vitest: '>=3.0.0'
@@ -745,16 +745,16 @@ packages:
       vitest:
         optional: true
 
-  '@cloudhal/mcp-server@0.17.0':
-    resolution: {integrity: sha512-OYgMIXHbFSmLkRoopPU4YN8YGNdB520QE5eW44V7DQ65fqV8IRMmNQir6MWNogel3aCLYwb4oajARxdktN/A1w==}
+  '@cloudhal/mcp-server@0.18.0':
+    resolution: {integrity: sha512-HsMj8I8M85lMym+bPFEFPbGAiq3W6Fej/OhhsEFOnoCw/fYYvwPo+01a8mH8g+rS3QshvzE5CHI76g38mL2IeQ==}
     engines: {node: '>=24'}
 
-  '@cloudhal/release-verify@0.17.0':
-    resolution: {integrity: sha512-vcr53ls/jzGpE78IGzZwUNJr5yNfo9TLtXidJC/hyPL0eMKgRKTBcHn4vZKqqnfwdJyrqX5vx7LlarlH8f8TSQ==}
+  '@cloudhal/release-verify@0.18.0':
+    resolution: {integrity: sha512-lM1GbwWIqS5PdLFZyaFx1KvjjA9hKe2bly2iWZyy+FoGzEEQKJ19cduCcIObX4ADjLi1e+LibLfCxDjt9gzw2A==}
     engines: {node: '>=24'}
 
-  '@cloudhal/schedules@0.17.0':
-    resolution: {integrity: sha512-uAALoce7dmGeh7BitJrQwogA74eHi5lhkJ5bWipZFZqPat7HEqkpy4A8mU7ISu/OrwC3W7Uagljw4i5DyTDrKg==}
+  '@cloudhal/schedules@0.18.0':
+    resolution: {integrity: sha512-CIs3ynGxp1giIzBliKlUrZgKvx4VlU8JDWhQkzu7syNFH3sgWqeaLVPUPJFvAd+8hNcqZyV/H5kh725usQe0BQ==}
     engines: {node: '>=24'}
     peerDependencies:
       vitest: '>=3.0.0'
@@ -762,8 +762,8 @@ packages:
       vitest:
         optional: true
 
-  '@cloudhal/storage@0.17.0':
-    resolution: {integrity: sha512-lMzMYh68BLUzwyyx/x/QbGb5fn6piO5Nq4/W8/hikBbObLDj2G94PHST10mx/kbUEgfy+EObRnyJyujH9FCu2g==}
+  '@cloudhal/storage@0.18.0':
+    resolution: {integrity: sha512-whMgBgX9uy59pkbHABNmpyQXNw8VeeJE6K5XFx3YEF4dTYgQVmO9q0xuhAoivolTZE5YHQ1QHvhMkjoldYE13w==}
     engines: {node: '>=24'}
     peerDependencies:
       better-sqlite3: ^13.0.0
@@ -3486,25 +3486,25 @@ snapshots:
       dotenv: 16.3.1
       undici: 7.30.2
 
-  '@cloudhal/agent-runtime@0.17.0(better-sqlite3@13.2.0)':
+  '@cloudhal/agent-runtime@0.18.0(better-sqlite3@13.2.0)':
     dependencies:
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
     transitivePeerDependencies:
       - better-sqlite3
       - miniflare
       - vitest
 
-  '@cloudhal/analytics@0.17.0(better-sqlite3@13.2.0)':
+  '@cloudhal/analytics@0.18.0(better-sqlite3@13.2.0)':
     dependencies:
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
       web-vitals: 6.2.3
     transitivePeerDependencies:
       - better-sqlite3
       - miniflare
 
-  '@cloudhal/api@0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)':
+  '@cloudhal/api@0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)':
     dependencies:
       '@better-auth/api-key': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.0)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(better-auth@1.7.30)(better-call@1.4.6(zod@4.6.7))
       '@better-auth/cimd': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.0)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/oauth-provider@1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.0)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-auth@1.7.30)(better-call@1.4.6(zod@4.6.7)))(better-auth@1.7.30)(better-call@1.4.6(zod@4.6.7))
@@ -3513,16 +3513,16 @@ snapshots:
       '@better-auth/oauth-provider': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.0)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-auth@1.7.30)(better-call@1.4.6(zod@4.6.7))
       '@better-auth/passkey': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.0)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-auth@1.7.30)(better-call@1.4.6(zod@4.6.7))(nanostores@1.5.5)
       '@better-auth/utils': 0.5.2
-      '@cloudhal/agent-runtime': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/analytics': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/astro-renderer': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      '@cloudhal/comments': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/core-ts': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/forms': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/mcp-server': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      '@cloudhal/schedules': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/agent-runtime': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/analytics': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/astro-renderer': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      '@cloudhal/comments': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/core-ts': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/forms': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/mcp-server': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      '@cloudhal/schedules': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
       better-auth: 1.7.30
       better-call: 1.4.6(zod@4.6.7)
       hono: 4.13.23
@@ -3573,14 +3573,14 @@ snapshots:
       - yaml
       - zod
 
-  '@cloudhal/astro-renderer@0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)':
+  '@cloudhal/astro-renderer@0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)':
     dependencies:
-      '@cloudhal/analytics': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/comments': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/core-ts': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/forms': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/analytics': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/comments': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/core-ts': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/forms': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
       astro: 7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       marked: 18.1.1
       parse5: 8.1.0
@@ -3604,21 +3604,21 @@ snapshots:
       - vitest
       - yaml
 
-  '@cloudhal/cli@0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(hono@4.13.23)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)':
+  '@cloudhal/cli@0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(hono@4.13.23)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)':
     dependencies:
-      '@cloudhal/agent-runtime': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/analytics': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/api': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)
-      '@cloudhal/astro-renderer': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      '@cloudhal/cloudflare': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)
-      '@cloudhal/comments': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/core-ts': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/forms': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/mcp-server': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      '@cloudhal/release-verify': 0.17.0
-      '@cloudhal/schedules': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/agent-runtime': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/analytics': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/api': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)
+      '@cloudhal/astro-renderer': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      '@cloudhal/cloudflare': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)
+      '@cloudhal/comments': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/core-ts': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/forms': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/mcp-server': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      '@cloudhal/release-verify': 0.18.0
+      '@cloudhal/schedules': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
       '@hono/node-server': 2.1.11(hono@4.13.23)
       astro: 7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       better-sqlite3: 13.2.0
@@ -3663,18 +3663,18 @@ snapshots:
       - yaml
       - zod
 
-  '@cloudhal/cloudflare@0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)':
+  '@cloudhal/cloudflare@0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)':
     dependencies:
-      '@cloudhal/agent-runtime': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/analytics': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/api': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)
-      '@cloudhal/comments': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/core-ts': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/forms': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/mcp-server': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      '@cloudhal/schedules': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/agent-runtime': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/analytics': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/api': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(@better-fetch/fetch@1.3.3)(@hono/node-server@2.1.11(hono@4.13.23))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(nanostores@1.5.5)(yaml@2.9.1)(zod@4.6.7)
+      '@cloudhal/comments': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/core-ts': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/forms': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/mcp-server': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      '@cloudhal/schedules': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@astrojs/cloudflare'
@@ -3718,25 +3718,25 @@ snapshots:
       - vue
       - yaml
 
-  '@cloudhal/comments@0.17.0(better-sqlite3@13.2.0)':
+  '@cloudhal/comments@0.18.0(better-sqlite3@13.2.0)':
     dependencies:
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/core-ts': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/core-ts': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
     transitivePeerDependencies:
       - better-sqlite3
       - miniflare
 
-  '@cloudhal/core-contracts@0.17.0':
+  '@cloudhal/core-contracts@0.18.0':
     dependencies:
       ajv: 8.20.0
       ajv-formats: 3.0.1
 
-  '@cloudhal/core-ts@0.17.0(better-sqlite3@13.2.0)':
+  '@cloudhal/core-ts@0.18.0(better-sqlite3@13.2.0)':
     dependencies:
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/schedules': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/schedules': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
       '@tiptap/core': 3.35.1(@tiptap/pm@3.35.1)
       '@tiptap/extension-image': 3.35.1(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))
       '@tiptap/extension-list': 3.35.1(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)
@@ -3752,27 +3752,27 @@ snapshots:
       - miniflare
       - vitest
 
-  '@cloudhal/forms@0.17.0(better-sqlite3@13.2.0)':
+  '@cloudhal/forms@0.18.0(better-sqlite3@13.2.0)':
     dependencies:
-      '@cloudhal/comments': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/core-ts': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/comments': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/core-ts': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
     transitivePeerDependencies:
       - better-sqlite3
       - miniflare
 
-  '@cloudhal/mcp-server@0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)':
+  '@cloudhal/mcp-server@0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)':
     dependencies:
-      '@cloudhal/agent-runtime': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/analytics': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/astro-renderer': 0.17.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      '@cloudhal/comments': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/core-ts': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/forms': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/schedules': 0.17.0(better-sqlite3@13.2.0)
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/agent-runtime': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/analytics': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/astro-renderer': 0.18.0(@astrojs/cloudflare@14.4.11(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261203.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1))(yaml@2.9.1))(astro@7.5.0(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(better-sqlite3@13.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      '@cloudhal/comments': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/core-ts': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/forms': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/schedules': 0.18.0(better-sqlite3@13.2.0)
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
       '@modelcontextprotocol/server': 2.4.0
     transitivePeerDependencies:
       - '@astrojs/cloudflare'
@@ -3793,24 +3793,24 @@ snapshots:
       - vitest
       - yaml
 
-  '@cloudhal/release-verify@0.17.0':
+  '@cloudhal/release-verify@0.18.0':
     dependencies:
       '@noble/hashes': 2.4.0
       ajv: 8.20.0
       ajv-formats: 3.0.1
 
-  '@cloudhal/schedules@0.17.0(better-sqlite3@13.2.0)':
+  '@cloudhal/schedules@0.18.0(better-sqlite3@13.2.0)':
     dependencies:
-      '@cloudhal/core-contracts': 0.17.0
-      '@cloudhal/storage': 0.17.0(better-sqlite3@13.2.0)
+      '@cloudhal/core-contracts': 0.18.0
+      '@cloudhal/storage': 0.18.0(better-sqlite3@13.2.0)
       temporal-polyfill: 1.0.9
     transitivePeerDependencies:
       - better-sqlite3
       - miniflare
 
-  '@cloudhal/storage@0.17.0(better-sqlite3@13.2.0)':
+  '@cloudhal/storage@0.18.0(better-sqlite3@13.2.0)':
     dependencies:
-      '@cloudhal/core-contracts': 0.17.0
+      '@cloudhal/core-contracts': 0.18.0
     optionalDependencies:
       better-sqlite3: 13.2.0
 
