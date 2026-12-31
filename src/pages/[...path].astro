@@ -214,6 +214,8 @@ const media: MediaContext = {
   budget: placeholderBudget(),
   // RFC-0038: entry links follow the site's collection permalinks.
   permalinks: site,
+  // Dates show the day in the site's time zone (UTC without one).
+  timeZone: site.timeZone,
 };
 const t = strings(locale, site.theme.config?.strings);
 const index = route.kind === "archive" ? route.index : await loadTaxonomyIndex(source, locale);
@@ -479,6 +481,6 @@ const searchForm = searchAvailable(config, source)
     </Fragment>
   )}
   {route.kind === "archive" && <Archive archive={route.archive} t={t} media={media} />}
-  {route.kind === "search" && <Search search={route.search} locale={locale} t={t} />}
+  {route.kind === "search" && <Search search={route.search} locale={locale} t={t} media={media} />}
   {route.kind === "not-found" && !isMenu && <NotFound t={t} search={searchForm !== undefined} />}
 </Base>

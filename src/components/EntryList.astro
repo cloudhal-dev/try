@@ -3,7 +3,7 @@
  * A list of articles as cards: cover thumbnail (when the article has one), title, summary,
  * publication date and reading time.
  */
-import { readingMinutes } from "@cloudhal/astro-renderer/kit";
+import { formatEntryDate, readingMinutes } from "@cloudhal/astro-renderer/kit";
 import { renderBody } from "@cloudhal/astro-renderer/markdown";
 import { imageAttributes, type MediaContext } from "@cloudhal/astro-renderer/media";
 import { entryPath } from "@cloudhal/astro-renderer/routing";
@@ -17,8 +17,7 @@ interface Props {
 }
 const { entries, locale, media } = Astro.props;
 const t = strings(locale);
-const date = (iso: string) =>
-  new Date(iso).toLocaleDateString(locale, { year: "numeric", month: "long", day: "numeric" });
+const date = (iso: string) => formatEntryDate(iso, locale, media?.timeZone);
 const cover = (e: ContentEntry) => {
   const asset = e.coverImage?.assetId ? media?.assets?.get(e.coverImage.assetId) : undefined;
   if (!asset || !e.coverImage) return undefined;
